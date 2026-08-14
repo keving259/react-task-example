@@ -1,6 +1,6 @@
 {
   "name": "react-tasks-application",
-  "homepage":"https://keving259.github.io/react-task-example/",
+  "homepage": "https://keving259.github.io/react-task-example/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,9 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "sh deploy.sh"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
